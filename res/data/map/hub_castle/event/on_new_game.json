@@ -1,0 +1,52 @@
+{
+	"activator": "",
+	"script": [
+		
+		"//------------------------- Movement ------------------------------------//",
+		
+		"controllock true",
+		"cameralock true",
+
+		"spawnunit bfce0c80-ebe4-487d-90a1-a869e0c4e8b9 5 19 true true",
+		"spawnunit ffc6dde5-9d4a-414a-a4a3-875fac2c8dc2 5 20 false, true",
+
+		"continuous true",
+		"moveunit bfce0c80-ebe4-487d-90a1-a869e0c4e8b9 5 16",
+		"moveunit ffc6dde5-9d4a-414a-a4a3-875fac2c8dc2 5 17",
+		"continuous false",
+
+		"tileaction 5 15 bfce0c80-ebe4-487d-90a1-a869e0c4e8b9",
+
+		"continuous true",
+		"moveunit bfce0c80-ebe4-487d-90a1-a869e0c4e8b9 5 13",
+		"moveunit ffc6dde5-9d4a-414a-a4a3-875fac2c8dc2 5 14",
+		"continuous false",		
+
+		"tileaction 5 15 bfce0c80-ebe4-487d-90a1-a869e0c4e8b9",
+
+		"continuous true",
+		"moveunit bfce0c80-ebe4-487d-90a1-a869e0c4e8b9 4 13",
+		"moveunit ffc6dde5-9d4a-414a-a4a3-875fac2c8dc2 5 13",
+		"continuous false",
+
+		"poselock bfce0c80-ebe4-487d-90a1-a869e0c4e8b9 true",
+		"dir bfce0c80-ebe4-487d-90a1-a869e0c4e8b9 2 2",
+		"moveunit ffc6dde5-9d4a-414a-a4a3-875fac2c8dc2 6 13",
+		"poselock ffc6dde5-9d4a-414a-a4a3-875fac2c8dc2 true",
+		"dir ffc6dde5-9d4a-414a-a4a3-875fac2c8dc2 0 0",
+
+		"//----------------------------- Talking ---------------------------------//",
+
+		"addpauseeffect 100 ffc6dde5-9d4a-414a-a4a3-875fac2c8dc2",
+		"wait 300",
+		"script hub_new_game.json",
+
+		"moveunit 368d5609-a107-4942-96ee-d2b500c06a25 5 8",
+		"moveunit 368d5609-a107-4942-96ee-d2b500c06a25 5 12",
+		"poselock 368d5609-a107-4942-96ee-d2b500c06a25 true",
+		"dir 368d5609-a107-4942-96ee-d2b500c06a25 4 0",
+		"dir bfce0c80-ebe4-487d-90a1-a869e0c4e8b9 3 0",
+		"dir ffc6dde5-9d4a-414a-a4a3-875fac2c8dc2 3 0"
+		
+	]
+}

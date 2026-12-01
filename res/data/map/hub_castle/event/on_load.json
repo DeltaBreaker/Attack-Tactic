@@ -18,29 +18,13 @@
 		"loadunit res/data/map/hub_castle/unit/unit_ciel.dat",
 
 		"continuous false",
-		
-
-
-
-
-
-
-		"// Activate start menu here",
-
-
-
-
-
-
-
-
-
 
 		"wait 72",
 		"fade 1 1 1 0",
-		"wait 144",
-		
+
+		"hidecursor true",
 		"controllock false",
+		"loadmenu",
 		
 		"// Just sets the save file name if not done before",
 		"init load_state 0",

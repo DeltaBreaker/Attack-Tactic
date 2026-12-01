@@ -1,0 +1,101 @@
+[
+	{
+		"text": [
+			"where are we&"
+		],
+		"charTime": [
+			8
+		],
+		"units": [
+			{
+				"portrait": "portrait_allan",
+				"expression": "portrait_male_0_happy_eyes",
+				"mouth": "portrait_mouth_annoyed"
+			},
+			{
+				"portrait": "portrait_almyra",
+				"expression": "portrait_female_happy_eyes",
+				"mouth": "portrait_mouth_annoyed"
+			}
+		],
+		"highlight": 1
+	},
+	{
+		"text": [
+			"Some sort of dungeon&",
+			"It doesnt look familiar",
+			"to me."
+		],
+		"charTime": [
+			8,
+			8,
+			8
+		],
+		"units": [
+			{
+				"portrait": "portrait_allan",
+				"expression": "portrait_male_0_happy_eyes",
+				"mouth": "portrait_mouth_annoyed"
+			},
+			{
+				"portrait": "portrait_almyra",
+				"expression": "portrait_female_happy_eyes",
+				"mouth": "portrait_mouth_annoyed"
+			}
+		],
+		"highlight": 0
+	},
+	{
+		"text": [
+			"Well wherever this is",
+			"we need to find a way",
+			"to get back home."
+		],
+		"charTime": [
+			8,
+			8,
+			8
+		],
+		"units": [
+			{
+				"portrait": "portrait_allan",
+				"expression": "portrait_male_0_happy_eyes",
+				"mouth": "portrait_mouth_annoyed"
+			},
+			{
+				"portrait": "portrait_almyra",
+				"expression": "portrait_female_happy_eyes",
+				"mouth": "portrait_mouth_annoyed"
+			}
+		],
+		"highlight": 1
+	},
+	{
+		"text": [
+			"I think I can help",
+			"with that."
+		],
+		"charTime": [
+			8,
+			8
+		],
+		"units": [
+			{
+				"portrait": "portrait_allan",
+				"expression": "portrait_male_0_happy_eyes",
+				"mouth": "portrait_mouth_annoyed"
+			},
+			{
+				"portrait": "portrait_almyra",
+				"expression": "portrait_female_happy_eyes",
+				"mouth": "portrait_mouth_annoyed"
+			},
+			{
+				"portrait": "portrait_teryn",
+				"expression": "portrait_male_0_happy_eyes",
+				"mouth": "portrait_mouth_sly"
+			}
+		],
+		"highlight": 2
+	}
+]

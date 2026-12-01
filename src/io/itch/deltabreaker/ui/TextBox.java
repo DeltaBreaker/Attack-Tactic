@@ -125,30 +125,30 @@ public class TextBox extends UIBox {
 				for (int i = 0; i < units[currentBlock].length; i++) {
 					if (highlights[currentBlock] == i) {
 						BatchSorter.add(units[currentBlock][i] + ".dae", units[currentBlock][i] + ".png", "static_3d", Material.DEFAULT.toString(),
-								Vector3f.add(position, new Vector3f(-position.getX() + i * 40 - (units[currentBlock].length - 1) * 20, 36 - openInt / 2, 0)), (i + 1 <= units[currentBlock].length / 2.0) ? Vector3f.EMPTY : Vector3f.FLIPPED,
+								Vector3f.add(position, new Vector3f(-position.getX() + i * 40 - (units[currentBlock].length - 1) * 20, 36 - openInt / 2, 0)), (i + 1 <= units[currentBlock].length / 2.0 || highlights[currentBlock] > i) ? Vector3f.EMPTY : Vector3f.FLIPPED,
 								Vector3f.SCALE_HALF, Vector4f.COLOR_BASE, false, true);
 						BatchSorter.add(expressions[currentBlock][i] + "_" + blinkFrame + ".dae", expressions[currentBlock][i] + "_" + blinkFrame + ".png", "static_3d", Material.DEFAULT.toString(),
 								Vector3f.add(position, new Vector3f(-position.getX() + i * 40 - (expressions[currentBlock].length - 1) * 20, 36 - openInt / 2, 0.05f)),
-								(i + 1 <= expressions[currentBlock].length / 2.0) ? Vector3f.EMPTY : Vector3f.FLIPPED, Vector3f.SCALE_HALF, Vector4f.COLOR_BASE, false, true);
+								(i + 1 <= expressions[currentBlock].length / 2.0 || highlights[currentBlock] > i) ? Vector3f.EMPTY : Vector3f.FLIPPED, Vector3f.SCALE_HALF, Vector4f.COLOR_BASE, false, true);
 						if (charsRevealed == boxText[currentBlock][currentLine].length()) {
 							BatchSorter.add(mouth[currentBlock][i] + ".dae", mouth[currentBlock][i] + ".png", "static_3d", Material.DEFAULT.toString(),
 									Vector3f.add(position, new Vector3f(-position.getX() + i * 40 - (expressions[currentBlock].length - 1) * 20, 36 - openInt / 2, 0.05f)),
-									(i + 1 <= expressions[currentBlock].length / 2.0) ? Vector3f.EMPTY : Vector3f.FLIPPED, Vector3f.SCALE_HALF, Vector4f.COLOR_BASE, false, true);
+									(i + 1 <= expressions[currentBlock].length / 2.0 || highlights[currentBlock] > i) ? Vector3f.EMPTY : Vector3f.FLIPPED, Vector3f.SCALE_HALF, Vector4f.COLOR_BASE, false, true);
 						} else {
 							BatchSorter.add("portrait_mouth_talk_" + talkFrame + ".dae", "portrait_mouth_talk_" + talkFrame + ".png", "static_3d", Material.DEFAULT.toString(),
 									Vector3f.add(position, new Vector3f(-position.getX() + i * 40 - (expressions[currentBlock].length - 1) * 20, 36 - openInt / 2, 0.05f)),
-									(i + 1 <= expressions[currentBlock].length / 2.0) ? Vector3f.EMPTY : Vector3f.FLIPPED, Vector3f.SCALE_HALF, Vector4f.COLOR_BASE, false, true);
+									(i + 1 <= expressions[currentBlock].length / 2.0 || highlights[currentBlock] > i) ? Vector3f.EMPTY : Vector3f.FLIPPED, Vector3f.SCALE_HALF, Vector4f.COLOR_BASE, false, true);
 						}
 					} else {
 						BatchSorter.add(units[currentBlock][i] + ".dae", units[currentBlock][i] + ".png", "static_3d", Material.DEFAULT.toString(),
-								Vector3f.add(position, new Vector3f(-position.getX() + i * 40 - (units[currentBlock].length - 1) * 20, 36 - openInt / 2, 0)), (i + 1 <= units[currentBlock].length / 2.0) ? Vector3f.EMPTY : Vector3f.FLIPPED,
+								Vector3f.add(position, new Vector3f(-position.getX() + i * 40 - (units[currentBlock].length - 1) * 20, 36 - openInt / 2, 0)), (i + 1 <= units[currentBlock].length / 2.0 || highlights[currentBlock] > i) ? Vector3f.EMPTY : Vector3f.FLIPPED,
 								Vector3f.SCALE_HALF, Vector4f.COLOR_GRAY, false, true);
 						BatchSorter.add(expressions[currentBlock][i] + "_0.dae", expressions[currentBlock][i] + "_0.png", "static_3d", Material.DEFAULT.toString(),
 								Vector3f.add(position, new Vector3f(-position.getX() + i * 40 - (units[currentBlock].length - 1) * 20, 36 - openInt / 2, 0.05f)),
-								(i + 1 <= units[currentBlock].length / 2.0) ? Vector3f.EMPTY : Vector3f.FLIPPED, Vector3f.SCALE_HALF, Vector4f.COLOR_GRAY, false, true);
+								(i + 1 <= units[currentBlock].length / 2.0 || highlights[currentBlock] > i) ? Vector3f.EMPTY : Vector3f.FLIPPED, Vector3f.SCALE_HALF, Vector4f.COLOR_GRAY, false, true);
 						BatchSorter.add(mouth[currentBlock][i] + ".dae", mouth[currentBlock][i] + ".png", "static_3d", Material.DEFAULT.toString(),
 								Vector3f.add(position, new Vector3f(-position.getX() + i * 40 - (units[currentBlock].length - 1) * 20, 36 - openInt / 2, 0.05f)),
-								(i + 1 <= units[currentBlock].length / 2.0) ? Vector3f.EMPTY : Vector3f.FLIPPED, Vector3f.SCALE_HALF, Vector4f.COLOR_GRAY, false, true);
+								(i + 1 <= units[currentBlock].length / 2.0 || highlights[currentBlock] > i) ? Vector3f.EMPTY : Vector3f.FLIPPED, Vector3f.SCALE_HALF, Vector4f.COLOR_GRAY, false, true);
 					}
 				}
 			}
